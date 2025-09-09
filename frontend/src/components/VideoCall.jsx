@@ -74,6 +74,16 @@ const VideoCall = () => {
     };
   }, []);
 
+  // Assure la prévisualisation locale après le rendu du composant
+  useEffect(() => {
+    if (isInCall && localVideoRef.current && localStreamRef.current) {
+      localVideoRef.current.srcObject = localStreamRef.current;
+      localVideoRef.current.play().catch((error) => {
+        console.error('❌ Erreur lors du démarrage de la vidéo locale après montage:', error);
+      });
+    }
+  }, [isInCall]);
+
   const startLocalVideo = async () => {
     try {
       console.log('📹 Démarrage de la vidéo locale...');
@@ -467,5 +477,4 @@ const RemoteVideo = ({ userId, userName, stream }) => {
     </div>
   );
 };
-
 export default VideoCall;
