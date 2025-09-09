@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>WebRTC Call</title>
+    <style>
+      body { margin:0; font-family:system-ui, Arial, sans-serif; background:#0b1220; color:#e8eefc; }
+      .wrap { display:flex; flex-direction:column; gap:12px; padding:16px; max-width:1100px; margin:0 auto; }
+      .videos { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      video { width:100%; background:#111827; border-radius:16px; }
+      .controls { display:flex; gap:8px; flex-wrap:wrap; }
+      button { padding:10px 14px; border-radius:12px; border:0; cursor:pointer; }
+      .row { display:flex; align-items:center; gap:10px; }
+      .input { padding:8px 10px; border-radius:10px; border:1px solid #314070; background:#0f172a; color:#e8eefc; }
+      .badge { padding:4px 10px; background:#1f2937; border-radius:999px; font-size:12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
